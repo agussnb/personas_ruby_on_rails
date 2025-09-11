@@ -1,0 +1,11 @@
+<% content_for :title, "Personas" %>
+
+<h1>Personas</h1>
+<h2>Promedio de edad: <%= @promedio_edad.round(2) %></h2>
+<div id="personas" class="container_personas">
+  <% @personas.each do |persona| %>
+    <%= render persona %>
+  <% end %>
+  <%= link_to "Crear persona nueva", new_persona_path, class:"btn btn_create" %>
+</div>
+

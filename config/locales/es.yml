@@ -1,0 +1,17 @@
+es:
+  activerecord:
+    models:
+      persona: "Persona"
+    attributes:
+      persona:
+        nombre: "Nombre"
+        apellido: "Apellido"
+        dni: "DNI"
+        fecha_nacimiento: "Fecha de nacimiento"
+    errors:
+      messages:
+        blank: "no puede estar vacío"
+        not_a_number: "debe ser un número"
+        wrong_length: "debe tener %{count} caracteres"
+        too_short: "es demasiado corto (mínimo %{count} caracteres)"
+        too_long: "es demasiado largo (máximo %{count} caracteres)"

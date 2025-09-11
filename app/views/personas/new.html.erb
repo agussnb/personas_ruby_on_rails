@@ -1,0 +1,11 @@
+<% content_for :title, "Agregar una nueva persona" %>
+
+<h1>Agregar persona nueva</h1>
+
+<%= render "form", persona: @persona %>
+
+<br>
+
+<div>
+  <%= link_to "Volver al listado", personas_path ,class:"btn btn_back_create"%>
+</div>

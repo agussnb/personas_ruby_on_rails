@@ -1,0 +1,28 @@
+<div class="card" id="<%= dom_id persona %>">
+    <p>
+        <strong>Nombre:</strong>
+        <%= persona.nombre %>
+    </p>
+    <p>
+        <strong>Apellido:</strong>
+        <%= persona.apellido %>
+    </p>
+    <p>
+        <strong>Fecha de nacimiento:</strong>
+        <%= persona.fecha_nacimiento %>
+    </p>
+    <p>
+        <strong>Dni:</strong>
+        <%= persona.dni %>
+    </p>
+    <p>
+        <strong>Edad:</strong>
+        <%= persona.edad %>
+    </p>
+    <br>
+    <% unless controller.action_name == "show" %>
+    <%= link_to "Detalle de la persona", persona, class: "btn" %>
+    <% end %>
+    <br>
+    <br>
+</div>

@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #272626;
+}
+
+a{
+    text-decoration: none;
+}
+
+h1{
+    text-align: center;
+    color: #fff;
+}
+
+h2{
+    text-align: center;
+    color: #fff;
+}
+
+
+/* Custom classes */
+
+  /*----------------------- buttons -----------------------*/
+.btn {
+  max-width: fit-content;
+  max-height: fit-content;
+  padding: 10px 20px;             
+  background-color: #17bff2;     
+  color: white;                   
+  text-decoration: none !important;        
+  border-radius: 5px;             
+  font-size: 20px;               
+  font-weight: bold;             
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #00c3ff;     
+}
+
+.btn:active {
+  background-color: #3dd1fd;      
+}
+
+.btn_edit {
+  background-color: #17a2b8;
+}
+.btn_edit:hover {
+  background-color: #138496;
+  transform: translateY(-2px);
+}
+
+.btn_back {
+  background-color: #6c757d;
+}
+.btn_back:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+}
+
+.btn_erase {
+  background-color: #dc3545;
+}
+.btn_erase:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+}
+
+.btn_back_create{
+    position: absolute;
+    left: 50%;
+    bottom: 20%;
+    transform: translate(-50%, -50%);
+}
+
+.btn_create{
+    position: absolute;
+    top: 2%;
+    right: 2%;
+}
+  /*----------------------- buttons -----------------------*/
+/*----------------------- card ----------------------- */
+.card {
+  background-color: #fff;        
+  border-radius: 8px;            
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 16px;
+  margin: 1rem;                              
+  max-width: 400px;  
+  max-height: 600px;             
+  font-family: Arial, sans-serif; 
+  font-size: 25px;
+  text-align: center;
+  transition: transform 0.2s ease; 
+}
+
+.card p{
+    margin: 15px 0;
+}
+
+.card:hover {
+  transform: translateY(-5px);    
+}
+
+.card_detail{
+   position: absolute;
+   left: 50%;
+   bottom: 20%;
+   transform: translate(-50%, -50%);
+}
+
+/*----------------------- card ----------------------- */
+
+/*----------------------- containers ----------------------- */
+.container_btn_detail_personas {
+  display: flex;                 
+  justify-content: center;       
+  gap: 15px;                      
+  margin-top: 60px;
+}
+
+.container_btn_detail_personas a,
+.container_btn_detail_personas form button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-decoration: none;
+}
+
+.container_personas{
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    column-gap: 1px;
+  
+}
+
+.container_btn_edit{
+    position: fixed;
+    left: 50%;
+    bottom: 20%;
+    transform: translate(-50%, -50%);
+
+}
+/*----------------------- form ----------------------- */
+.form-container {
+  max-width: 400px;        
+  margin: 30px auto;        
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.form-container h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #c00; 
+}
+
+.form-container ul {
+  margin: 10px 0 20px;
+  padding-left: 20px;
+  color: #c00;
+}
+/*----------------------- containers ----------------------- */
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.form-submit {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-submit:hover {
+  background-color: #0056b3;
+}
+/*----------------------- form ----------------------- */

@@ -1,0 +1,13 @@
+
+
+<div class="card_detail">
+  <%= render @persona%>
+</div>
+
+<div class="container_btn_detail_personas">
+
+  <%= link_to "Editar persona", edit_persona_path(@persona) ,class:"btn_edit"%> 
+  <%= link_to "Volver al listado", personas_path , class:"btn_back"%>
+  <%= button_to "Borrar persona", @persona, method: :delete ,class:"btn_erase"%>
+
+</div>
